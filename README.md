@@ -15,7 +15,8 @@
 
 <p align="center">
   <a href="#-descargas-oficiales-v100">Descargas</a> Â·
-  <a href="./docs/USER_GUIDE.md"><strong>ðŸ“– GuÃ­a de Uso</strong></a> Â·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><strong>ðŸ“„ GuÃ­a de Uso (PDF)</strong></a> Â·
+  <a href="./docs/USER_GUIDE.md">GuÃ­a Web</a> Â·
   <a href="#-requisitos-del-sistema-mÃ­nimos-y-recomendados">Requisitos</a> Â·
   <a href="#-capturas-de-la-plataforma">Capturas</a> Â·
   <a href="#-caracterÃ­sticas-principales">CaracterÃ­sticas</a> Â·
@@ -32,6 +33,7 @@
   <img src="https://img.shields.io/badge/electron-35.x-47848f.svg" alt="Electron 35" />
   <img src="https://img.shields.io/badge/sqlite-FTS5%20%7C%20v16-003b57.svg" alt="SQLite FTS5" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Proprietary%20EULA%20%7C%20Dkript%20Inc.-b91c1c.svg" alt="Proprietary EULA" /></a>
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><img src="https://img.shields.io/badge/Gu%C3%ADa%20de%20Usuario-Descargar%20PDF-047857.svg" alt="Descargar GuÃ­a de Usuario PDF" /></a>
 </p>
 
 ---
@@ -114,7 +116,8 @@
   ðŸš€ <strong>Web App (prÃ³ximamente):</strong> <code>appworsyra.dkript.com</code><br />
   ðŸ“¥ <a href="./docs/downloads/index.html"><strong>Portal de Descargas (HTML)</strong></a> Â·
   ðŸ“¦ <a href="https://github.com/dkript-web/worsyra-studio/releases"><strong>GitHub Releases</strong></a> Â·
-  ðŸ“– <a href="./docs/USER_GUIDE.md"><strong>GuÃ­a de Uso paso a paso (con capturas)</strong></a>
+  ðŸ“„ <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><strong>Descargar GuÃ­a de Uso (PDF Â· Gratis vs. Pro)</strong></a> Â·
+  ðŸ“– <a href="./docs/USER_GUIDE.md"><strong>Leer GuÃ­a en GitHub</strong></a>
 </p>
 
 > [!NOTE]

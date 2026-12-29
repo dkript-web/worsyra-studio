@@ -5,7 +5,7 @@
 # Guía de Usuario — WORSYRA Studio
 
 > **Versión documentada:** `v1.0.0` (Lanzamiento Público Oficial) · **© 2026 Dkript Inc. Todos los derechos reservados.**  
-> **Acceso de Lanzamiento:** Todas las funciones completas están habilitadas gratuitamente por tiempo limitado de lanzamiento. Al abrir por primera vez, acepta el **Acuerdo Legal (EULA)** y configura tus Biblias/Cantos (o pulsa **`Continuar sin archivos`** para iniciar al instante sin errores).  
+> **Descargar en PDF:** [`WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf`](./WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf) · **Acceso de Lanzamiento:** Todas las funciones completas (incluyendo módulos Pro) están habilitadas gratuitamente por tiempo limitado de lanzamiento. Al abrir por primera vez, acepta el **Acuerdo Legal (EULA)** y configura tus Biblias/Cantos (o pulsa **`Continuar sin archivos`** para iniciar al instante sin errores).  
 > Esta guía está pensada para **voluntarios de proyección, líderes de alabanza, pastores y equipos de transmisión**. Está redactada en lenguaje sencillo, paso a paso y con capturas reales de la aplicación.  
 > **Interfaz limpia, tooltips inteligentes, Tema Claro/Oscuro, Idioma ES/EN y Créditos/Licencia:** los botones de acción usan el paquete de **83 íconos propios de WORSYRA Studio** con tooltips flotantes inteligentes (`0.4 s` de retardo) que nunca se recortan en bordes ni contenedores. Desde **Configuración (`⚙`)** en la barra superior puedes alternar entre **Tema Oscuro / Claro**, cambiar el idioma de la interfaz (**Español / English** o instalar paquetes `.worsyra-lang.json` por separado), bloquear el tamaño de paneles, gestionar la optimización automática de Media y consultar la sección **Licencia, Autoría y Créditos** (derechos propietarios de **Dkript Inc.** y atribución técnica de FFmpeg y librerías de terceros).
 
@@ -25,6 +25,7 @@
 8. [Estudio de `Transmisión` (4K y Multiplataforma)](#8-estudio-de-transmisión-4k-y-multiplataforma)
 9. [Salidas Independientes, Pantalla de Escenario y Respaldos](#9-salidas-independientes-pantalla-de-escenario-y-respaldos)
 10. [Atajos de Teclado y Preguntas Frecuentes](#10-atajos-de-teclado-y-preguntas-frecuentes)
+11. [Planes y Funciones: Edición Gratuita vs. Edición Pro (De Pago)](#11-planes-y-funciones-edición-gratuita-vs-edición-pro-de-pago)
 
 ---
 
@@ -316,6 +317,33 @@ Desde la pestaña **`Salidas`** supervisas todas tus pantallas en un solo lugar:
   No hay problema: el buscador reconoce coincidencias parciales (`blime`, `calvar`) y errores tipográficos o de acentos (`sublyme grasia`, `cuan grnade`, `Juna 3 16`, `Fil 4 13`) para que siempre encuentres el recurso en segundos.
 - **¿Qué pasa si se cierra el programa o se va la luz?**  
   Cada cambio se guarda automáticamente en la base local SQLite. Al volver a abrir WORSYRA Studio recuperas tu servicio, pantallas, bloqueos y posición exacta al instante.
+
+---
+
+## 11. Planes y Funciones: Edición Gratuita vs. Edición Pro (De Pago)
+
+> **Aviso de Lanzamiento `v1.0.0` (Tiempo Limitado):** Durante el periodo promocional de lanzamiento de la versión **`v1.0.0`**, **todas las funciones de la tabla inferior (Gratuita + Pro) se encuentran 100% desbloqueadas sin costo**. En versiones posteriores se activará la validación oficial de licencias emitidas exclusivamente por **Dkript Inc.** para delimitar el plan **Gratuito** y los planes **Pro / Institucional**.
+
+| Función / Módulo | Edición Gratuita (`Free`) | Edición Pro / De Pago (`Pro`) |
+| :--- | :---: | :---: |
+| **Cabina de Producción en Vivo** (`Servicio`, `Previa`, `Al Aire`, `Blackout [B]`, `Limpiar [C]`, `Logo [L]` configurable) | ✅ Incluido | ✅ Incluido |
+| **Catálogo de Canciones Offline (SQLite FTS5)** — búsqueda rápida, acordes ocultos para congregación, `ES ⇄ EN`, importación multi-formato | ✅ Incluido | ✅ Incluido |
+| **Biblias Locales e Importación** (`XML`, `.xmm`, `Zefania`, `OSIS`, `USFX`, `JSON`, `CSV`), citas con rangos y selección múltiple | ✅ Incluido | ✅ Incluido |
+| **Presentaciones Base y Temas Visuales Base** + Diapositiva Rápida | ✅ Incluido | ✅ Incluido |
+| **Biblioteca `Media` con Carpetas estilo Windows (`2×2`)**, Fondos del Sistema y Papelera temporal de sesión | ✅ Incluido | ✅ Incluido |
+| **Salida Principal Limpia para Congregación (Templo)** en 1 proyector/pantalla externa | ✅ Incluido | ✅ Incluido |
+| **Tema Claro / Oscuro, Idioma `ES ↔ EN` automático** y respaldo local `.worsyra.json` | ✅ Incluido | ✅ Incluido |
+| **Editor Avanzado estilo Word / PowerPoint** (8 estilos, 7 tipografías, listas multinivel, 1–3 columnas, 8 manejadores de imagen y capas libres) | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Fondos Animados en bucle y Fondos personalizados por ítem** en el Orden del Servicio | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Salidas Independientes y Multipantalla Aislada** (varios proyectores/pantallas virtuales con contenido independiente y prioridad `1ª`/`2ª`) | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Pantalla de Escenario (`Stage Display`)** con acordes para músicos, siguiente diapositiva, alertas privadas, temporizador y Audio Auxiliar | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Estudio de Transmisión 4K UHD y Formatos Simultáneos** (`16:9`, `9:16`, `1:1`) + Grabación Local | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Transmisión RTMP Multiplataforma y Multi-Idioma (`ES + EN`)** con traducción bíblica offline, ventana monitor y **Auto-Ducking** | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Filtros Nativos de Micrófono** (Ruido, Gate, Compresor, EQ 3 Bandas, Limitador) y **Recorte de Fondo IA Offline** en cámara | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Control Remoto Colaborativo en Red Local (Servidor Privado Wi-Fi LAN)** con PIN de 6 dígitos y 3 roles | — | ⭐ Pro *(Gratis en v1.0.0)* |
+| **Sincronización con Servidor Central MySQL** para catálogos compartidos en varias sedes | — | ⭐ Pro *(Gratis en v1.0.0)* |
+
+> **Licenciamiento y Contacto Oficial:** Para información sobre futuras licencias institucionales o soporte comercial, escribe a **`dkript@outlook.com`** o visita **https://dkript.com**.
 
 ---
 
