@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WORSYRA Studio v1.0.0 — Descargas Oficiales | Dkript Inc.</title>
+    <meta
+      name="description"
+      content="Descarga WORSYRA Studio v1.0.0 para Windows y macOS (iOS y Android próximamente). Plataforma ligera y 100% offline de presentación y producción audiovisual por Dkript Inc."
+    />
+    <style>
+      :root {
+        --bg: #080b12;
+        --panel: #101624;
+        --panel-2: #151d2f;
+        --border: #24304a;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --brand: #38bdf8;
+        --brand-2: #0284c7;
+        --amber-bg: rgba(245, 158, 11, 0.14);
+        --amber-border: rgba(245, 158, 11, 0.42);
+        --amber-text: #fde68a;
+        --green: #34d399;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+        background: radial-gradient(circle at 20% 0%, #12213d 0%, var(--bg) 55%);
+        color: var(--text);
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 36px 20px 64px;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        background: rgba(56, 189, 248, 0.15);
+        color: var(--brand);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+      }
+      h1 {
+        margin: 14px 0 8px;
+        font-size: clamp(28px, 5vw, 44px);
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        margin: 0 auto;
+        max-width: 720px;
+        color: var(--muted);
+        font-size: 16px;
+      }
+      .promo-banner {
+        margin: 24px auto 30px;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: var(--amber-bg);
+        border: 1px solid var(--amber-border);
+        color: var(--amber-text);
+        font-size: 13.5px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+        gap: 14px;
+        margin-bottom: 36px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .card.featured {
+        border-color: rgba(56, 189, 248, 0.55);
+        box-shadow: 0 18px 44px rgba(2, 132, 199, 0.18);
+      }
+      .os-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .os-icon {
+        width: 30px;
+        height: 30px;
+        flex-shrink: 0;
+      }
+      .os-tag {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--brand);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      .os-tag.soon {
+        color: var(--muted);
+      }
+      .card h2 {
+        margin: 0;
+        font-size: 20px;
+      }
+      .card p {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+        flex: 1;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 14px;
+        border-radius: 9px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1px solid transparent;
+        transition: transform 0.12s ease, opacity 0.12s ease;
+      }
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+      .btn-primary {
+        background: linear-gradient(180deg, #0ea5e9 0%, var(--brand-2) 100%);
+        color: #fff;
+      }
+      .btn-secondary {
+        background: var(--panel-2);
+        border-color: var(--border);
+        color: var(--text);
+      }
+      .btn-disabled {
+        background: rgba(148, 163, 184, 0.12);
+        border-color: var(--border);
+        color: var(--muted);
+        pointer-events: none;
+      }
+      .meta {
+        font-size: 11.5px;
+        color: var(--muted);
+      }
+      section.specs {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 22px;
+        margin-bottom: 24px;
+      }
+      section.specs h3 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+      th,
+      td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border);
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        color: var(--brand);
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 12.5px;
+      }
+      footer a {
+        color: var(--brand);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="pill">Lanzamiento Oficial · Versión 1.0.0 · 100% Offline-First</span>
+        <h1>Descargar WORSYRA Studio</h1>
+        <p class="lead">
+          Plataforma de presentación y producción audiovisual en vivo desarrollada por
+          <strong>Dkript Inc.</strong> Diseñada para correr fluida en PCs de bajos recursos y
+          escalar hasta producción 4K multi-idioma.
+        </p>
+      </header>
+
+      <div class="promo-banner">
+        <strong>Aviso de Lanzamiento v1.0.0 (Tiempo Limitado):</strong> Todas las funciones
+        completas están habilitadas gratuitamente únicamente por el periodo promocional de
+        lanzamiento. En futuras versiones se activarán planes Gratuito y Pro bajo licencia oficial
+        de <strong>Dkript Inc.</strong> Al abrir la aplicación por primera vez deberás aceptar el
+        Acuerdo de Licencia (EULA) y Términos de Uso.
+      </div>
+
+      <main class="grid" aria-label="Descargas por plataforma">
+        <article class="card featured">
+          <div class="os-head">
+            <img
+              class="os-icon"
+              src="../../assets/branding/icons/platforms/platform-windows.svg"
+              alt="Windows"
+            />
+            <span class="os-tag">Disponible · Windows x64</span>
+          </div>
+          <h2>Windows 10 / 11</h2>
+          <p>
+            Instalador Web ultra-ligero (~3 MB) que descarga automáticamente el paquete LZMA
+            comprimido (~72–82 MB) desde GitHub Releases y activa actualizaciones diferenciales.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Web-Setup-1.0.0.exe"
+            >Descargar Instalador Web (0.81 MB)</a
+          >
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Setup-Offline-1.0.0.exe"
+            >Instalador Offline (83.5 MB)</a
+          >
+          <span class="meta">Windows 10 (1903+) / 11 · 64-bit · 4 GB RAM mín.</span>
+        </article>
+
+        <article class="card">
+          <div class="os-head">
+            <img
+              class="os-icon"
+              src="../../assets/branding/icons/platforms/platform-apple.svg"
+              alt="macOS"
+            />
+            <span class="os-tag">Disponible · macOS</span>
+          </div>
+          <h2>macOS</h2>
+          <p>
+            Instaladores nativos <code>.dmg</code> optimizados para Apple Silicon (M1–M4) y equipos
+            Intel x64 con soporte multi-monitor y Keychain seguro.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-1.0.0-arm64.dmg"
+            >Apple Silicon M1–M4 (103.9 MB)</a
+          >
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-1.0.0-x64.dmg"
+            >macOS Intel x64 (106.9 MB)</a
+          >
+          <span class="meta">macOS 12 Monterey o superior · arm64 / x64</span>
+        </article>
+
+        <article class="card">
+          <div class="os-head">
+            <img
+              class="os-icon"
+              src="../../assets/branding/icons/platforms/platform-web.svg"
+              alt="Web"
+            />
+            <span class="os-tag soon">Próximamente · Navegador</span>
+          </div>
+          <h2>Web (Cloud)</h2>
+          <p>
+            Próximamente en <code>appworsyra.dkript.com</code> para preparar órdenes de servicio,
+            gestionar cantos y colaborar desde cualquier navegador sin instalar software en tu equipo.
+          </p>
+          <span class="btn btn-disabled">Próximamente · appworsyra.dkript.com</span>
+          <span class="meta">Sitio oficial del producto: worsyra.dkript.com</span>
+        </article>
+
+        <article class="card">
+          <div class="os-head">
+            <img
+              class="os-icon"
+              src="../../assets/branding/icons/platforms/platform-apple.svg"
+              alt="iOS"
+            />
+            <span class="os-tag soon">Próximamente · iOS</span>
+          </div>
+          <h2>iOS (iPhone / iPad)</h2>
+          <p>
+            Aplicación nativa en preparación. Desde la app de Windows/macOS puedes activar el
+            <strong>Control Remoto LAN (Wi-Fi local, sin internet)</strong> y controlarla desde
+            Safari.
+          </p>
+          <span class="btn btn-disabled">Próximamente para iOS</span>
+          <span class="meta">Control Remoto Wi-Fi incluido en PC/Mac</span>
+        </article>
+
+        <article class="card">
+          <div class="os-head">
+            <img
+              class="os-icon"
+              src="../../assets/branding/icons/platforms/platform-android.svg"
+              alt="Android"
+            />
+            <span class="os-tag soon">Próximamente · Android</span>
+          </div>
+          <h2>Android</h2>
+          <p>
+            Aplicación nativa en preparación. Desde la app de Windows/macOS puedes activar el
+            <strong>Control Remoto LAN (Wi-Fi local, sin internet)</strong> y controlarla desde
+            Chrome con PIN de 6 dígitos.
+          </p>
+          <span class="btn btn-disabled">Próximamente para Android</span>
+          <span class="meta">Control Remoto Wi-Fi incluido en PC/Mac</span>
+        </article>
+      </main>
+
+      <p style="text-align: center; font-size: 11.5px; color: var(--muted); margin: -18px 0 28px">
+        Windows® es marca registrada de Microsoft Corporation. macOS® y iOS® son marcas registradas
+        de Apple Inc. Android™ es marca de Google LLC. Los íconos de plataforma se usan únicamente
+        para identificar compatibilidad y no implican afiliación ni patrocinio.
+      </p>
+
+      <section class="specs" aria-label="Requisitos mínimos y recomendados">
+        <h3>Requisitos Mínimos y Recomendados</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Componente</th>
+              <th>Mínimo (Proyección en Templo)</th>
+              <th>Recomendado (Transmisión 1080p / Multi-Idioma / Recorte IA)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sistema Operativo</strong></td>
+              <td>Windows 10/11 64-bit · macOS 12+</td>
+              <td>Windows 11 64-bit · macOS 14+</td>
+            </tr>
+            <tr>
+              <td><strong>Procesador</strong></td>
+              <td>Dual-Core x64 (Core i3 6ª gen+ / Celeron N4020+ / Ryzen 3)</td>
+              <td>Quad-Core (Core i5 8ª gen+ / Ryzen 5 / Apple M1+)</td>
+            </tr>
+            <tr>
+              <td><strong>Memoria RAM</strong></td>
+              <td>4 GB (~160–240 MB en uso típico)</td>
+              <td>8 GB (16 GB para 4K o doble stream ES + EN)</td>
+            </tr>
+            <tr>
+              <td><strong>Gráficos / Salida</strong></td>
+              <td>Integrados DirectX 11 / WebGL + 2ª salida HDMI/VGA</td>
+              <td>Intel Iris Xe / Vega / GTX 1050+ / Apple Silicon</td>
+            </tr>
+            <tr>
+              <td><strong>Almacenamiento</strong></td>
+              <td>350 MB libres (~1 GB recomendado)</td>
+              <td>2 GB+ en SSD</td>
+            </tr>
+            <tr>
+              <td><strong>Internet</strong></td>
+              <td>No requerido (100% offline)</td>
+              <td>≥ 6 Mbps subida (1080p) · ≥ 12 Mbps (ES + EN)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="specs" aria-label="Aviso legal y privacidad">
+        <h3>Privacidad 100% Local y Responsabilidad de Contenidos</h3>
+        <p style="margin: 0; font-size: 13px; color: var(--muted)">
+          WORSYRA Studio es software propietario de <strong>Dkript Inc.</strong> y funciona 100% de
+          forma local sin telemetría. La distribución pública no incluye Biblias ni cancioneros con
+          derechos de autor; cada operador es responsable de importar sus propios archivos con
+          licencia (ej. CCLI o editoriales) y de cumplir las políticas de transmisión y privacidad.
+          Consulta
+          <a href="../../LICENSE" style="color: var(--brand)">LICENSE</a> y
+          <a href="../../TERMS_AND_PRIVACY.md" style="color: var(--brand)">TERMS_AND_PRIVACY.md</a>.
+        </p>
+      </section>
+
+      <footer>
+        <strong>WORSYRA Studio v1.0.0</strong> · Sitio Oficial: <code>worsyra.dkript.com</code> ·
+        Web App: <code>appworsyra.dkript.com</code> · Desarrollado por
+        <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) ·
+        <a href="https://dkript.com" target="_blank" rel="noopener noreferrer">dkript.com</a> ·
+        <a href="https://github.com/dkript-web/worsyra-studio" target="_blank" rel="noopener noreferrer"
+          >GitHub Oficial</a
+        >
+        · © 2026 Todos los derechos reservados.
+      </footer>
+    </div>
+  </body>
+</html>
