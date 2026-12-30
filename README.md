@@ -249,7 +249,7 @@ WORSYRA Studio está diseñado desde cero para correr fluido en computadoras mod
       Founder / Software Developer — <strong>Dkript Inc.</strong><br /><br />
       🌐 <strong>Sitio Oficial:</strong> <a href="https://dkript.com">https://dkript.com</a><br />
       💼 <strong>Portafolio Profesional:</strong> <a href="https://inteligenciadigital.mx">https://inteligenciadigital.mx</a><br />
-      ✉️ <strong>Contacto y Licenciamiento:</strong> <a href="mailto:dkript@outlook.com">dkript@outlook.com</a>
+      ✉️ <strong>Contacto y Licenciamiento:</strong> <a href="mailto:contacto@dkript.com">contacto@dkript.com</a>
     </td>
   </tr>
 </table>

@@ -1,7 +1,7 @@
 # WORSYRA Studio v1.0.0 — Términos de Uso, Política de Privacidad Local y Descargo Legal / Terms of Use & Local Privacy Policy
 
 > **Titular de Derechos / Rights Holder:** **Dkript Inc.** (Joel Jonathan Perez Delgado)  
-> **Sitio Oficial / Website:** https://dkript.com · **Contacto / Contact:** dkript@outlook.com  
+> **Sitio Oficial / Website:** https://dkript.com · **Contacto / Contact:** contacto@dkript.com  
 > **Versión del Acuerdo / Agreement Version:** `1.0.0` · **Vigencia / Effective Date:** 2026  
 > **Licencia Maestra / Master License:** Ver [`LICENSE`](./LICENSE)
 
@@ -57,4 +57,4 @@ Use for illegal acts, piracy, fraud, defamation, or violation of YouTube/Faceboo
 
 ---
 
-> **Contacto Oficial / Official Contact:** Dkript Inc. · Joel Jonathan Perez Delgado · https://dkript.com · `dkript@outlook.com`
+> **Contacto Oficial / Official Contact:** Dkript Inc. · Joel Jonathan Perez Delgado · https://dkript.com · `contacto@dkript.com`

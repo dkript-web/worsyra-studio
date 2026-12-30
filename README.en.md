@@ -239,7 +239,7 @@ Engineered from the ground up to run smoothly on modest booth computers (`0%` id
       Founder / Software Developer — <strong>Dkript Inc.</strong><br /><br />
       🌐 <strong>Official Website:</strong> <a href="https://dkript.com">https://dkript.com</a><br />
       💼 <strong>Portfolio:</strong> <a href="https://inteligenciadigital.mx">https://inteligenciadigital.mx</a><br />
-      ✉️ <strong>Contact &amp; Licensing:</strong> <a href="mailto:dkript@outlook.com">dkript@outlook.com</a>
+      ✉️ <strong>Contact &amp; Licensing:</strong> <a href="mailto:contacto@dkript.com">contacto@dkript.com</a>
     </td>
   </tr>
 </table>

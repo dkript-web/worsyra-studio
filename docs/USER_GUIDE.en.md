@@ -230,7 +230,7 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
 | **Collaborative Local Wi-Fi Remote Control (Private LAN Server)** with 6-digit PIN & 3 roles | — | ⭐ Pro *(Free in v1.0.0)* |
 | **Central MySQL Server Sync** for shared multi-campus song catalogs | — | ⭐ Pro *(Free in v1.0.0)* |
 
-> **Licensing & Official Contact:** For institutional licensing or commercial inquiries, email **`dkript@outlook.com`** or visit **https://dkript.com**.
+> **Licensing & Official Contact:** For institutional licensing or commercial inquiries, email **`contacto@dkript.com`** or visit **https://dkript.com**.
 
 ---
 

@@ -350,7 +350,7 @@ Desde la pestaña **`Salidas`** supervisas todas tus pantallas en un solo lugar:
 | **Control Remoto Colaborativo en Red Local (Servidor Privado Wi-Fi LAN)** con PIN de 6 dígitos y 3 roles | — | ⭐ Pro *(Gratis en v1.0.0)* |
 | **Sincronización con Servidor Central MySQL** para catálogos compartidos en varias sedes | — | ⭐ Pro *(Gratis en v1.0.0)* |
 
-> **Licenciamiento y Contacto Oficial:** Para información sobre futuras licencias institucionales o soporte comercial, escribe a **`dkript@outlook.com`** o visita **https://dkript.com**.
+> **Licenciamiento y Contacto Oficial:** Para información sobre futuras licencias institucionales o soporte comercial, escribe a **`contacto@dkript.com`** o visita **https://dkript.com**.
 
 ---
 
