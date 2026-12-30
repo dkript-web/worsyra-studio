@@ -4,8 +4,15 @@
 
 # Guía de Usuario — WORSYRA Studio
 
+<p align="center">
+  <a href="./USER_GUIDE.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol%20(Activo)-0284c7?style=for-the-badge" alt="Español" /></a>
+  <a href="./USER_GUIDE.en.md"><img src="https://img.shields.io/badge/Language-English-1e293b?style=for-the-badge" alt="Read in English" /></a>
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><img src="https://img.shields.io/badge/Descargar-PDF%20Oficial-047857?style=for-the-badge" alt="Descargar PDF" /></a>
+</p>
+
 > **Versión documentada:** `v1.0.0` (Lanzamiento Público Oficial) · **© 2026 Dkript Inc. Todos los derechos reservados.**  
-> **Descargar en PDF:** [`WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf`](./WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf) · **Acceso de Lanzamiento:** Todas las funciones completas (incluyendo módulos Pro) están habilitadas gratuitamente por tiempo limitado de lanzamiento. Al abrir por primera vez, acepta el **Acuerdo Legal (EULA)** y configura tus Biblias/Cantos (o pulsa **`Continuar sin archivos`** para iniciar al instante sin errores).  
+> **Descargar en PDF:** [`WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf`](./WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf) · **English:** [`USER_GUIDE.en.md`](./USER_GUIDE.en.md) / [`PDF (EN)`](./WORSYRA-Studio-User-Guide-v1.0.0-EN.pdf)  
+> **Acceso de Lanzamiento:** Todas las funciones completas (incluyendo módulos Pro) están habilitadas gratuitamente por tiempo limitado de lanzamiento. Al abrir por primera vez, acepta el **Acuerdo Legal (EULA)** y configura tus Biblias/Cantos (o pulsa **`Continuar sin archivos`** para iniciar al instante sin errores).  
 > Esta guía está pensada para **voluntarios de proyección, líderes de alabanza, pastores y equipos de transmisión**. Está redactada en lenguaje sencillo, paso a paso y con capturas reales de la aplicación.  
 > **Interfaz limpia, tooltips inteligentes, Tema Claro/Oscuro, Idioma ES/EN y Créditos/Licencia:** los botones de acción usan el paquete de **83 íconos propios de WORSYRA Studio** con tooltips flotantes inteligentes (`0.4 s` de retardo) que nunca se recortan en bordes ni contenedores. Desde **Configuración (`⚙`)** en la barra superior puedes alternar entre **Tema Oscuro / Claro**, cambiar el idioma de la interfaz (**Español / English** o instalar paquetes `.worsyra-lang.json` por separado), bloquear el tamaño de paneles, gestionar la optimización automática de Media y consultar la sección **Licencia, Autoría y Créditos** (derechos propietarios de **Dkript Inc.** y atribución técnica de FFmpeg y librerías de terceros).
 
