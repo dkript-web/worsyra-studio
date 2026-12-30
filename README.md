@@ -226,8 +226,8 @@ WORSYRA Studio está diseñado desde cero para correr fluido en computadoras mod
 
 ## 📚 Documentación Oficial
 
-- [**📄 Descargar Guía de Usuario Oficial en PDF — Español (Gratis vs. Pro · 5.6 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf)
-- [**📄 Download Official User Guide PDF — English (Free vs. Pro · 5.0 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-User-Guide-v1.0.0-EN.pdf)
+- [**📄 Descargar Guía de Usuario Oficial en PDF (Español · Gratis vs. Pro · 5.6 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf)
+- [**📄 Download Official User Guide PDF (English · Free vs. Pro · 5.0 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-User-Guide-v1.0.0-EN.pdf)
 - [**📖 Leer Guía en GitHub (Español)**](./docs/USER_GUIDE.md) · [**📖 Read Guide on GitHub (English)**](./docs/USER_GUIDE.en.md)
 - [**📥 Portal Web de Descargas (`docs/downloads/index.html`)**](./docs/downloads/index.html)
 - [**⚖️ Licencia Propietaria (EULA)**](./LICENSE) · [**🔒 Términos de Uso y Privacidad Local**](./TERMS_AND_PRIVACY.md)
