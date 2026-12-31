@@ -363,6 +363,6 @@ Desde la pestaña **`Salidas`** supervisas todas tus pantallas en un solo lugar:
 
 <p align="center">
   <img src="../assets/branding/dkript/logo-dkript.png" alt="Dkript Inc." width="150" /><br />
-  <strong>WORSYRA Studio v1.1.2</strong> · Sitio Oficial (próximamente): <code>worsyra.dkript.com</code> · Web App (próximamente): <code>appworsyra.dkript.com</code><br />
+  <strong>WORSYRA Studio v1.2.0</strong> · Sitio Oficial (próximamente): <code>worsyra.dkript.com</code> · Web App (próximamente): <code>appworsyra.dkript.com</code><br />
   Desarrollado por <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) · <a href="https://dkript.com">dkript.com</a> · © 2026 Todos los derechos reservados.
 </p>
