@@ -243,6 +243,6 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
 
 <p align="center">
   <img src="../assets/branding/dkript/logo-dkript.png" alt="Dkript Inc." width="150" /><br />
-  <strong>WORSYRA Studio v1.1.1</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
+  <strong>WORSYRA Studio v1.1.2</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
   Developed by <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) · <a href="https://dkript.com">dkript.com</a> · © 2026 All rights reserved.
 </p>
