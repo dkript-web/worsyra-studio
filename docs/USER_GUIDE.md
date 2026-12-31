@@ -322,6 +322,8 @@ Desde la pestaña **`Salidas`** supervisas todas tus pantallas en un solo lugar:
   Indica que WORSYRA Studio agrupó automáticamente varias interpretaciones o versiones de la **misma melodía (`≥ 60%` de coincidencia)** por artista dentro de una sola canción limpia. Al seleccionarla, podrás elegir la versión exacta del artista desde **`Versión / Artista`** (tanto en la previsualización de Producción como en *Media → Canciones*).
 - **¿Qué pasa si escribo mal el nombre de una alabanza o de un libro bíblico durante el culto?**  
   No hay problema: el buscador reconoce coincidencias parciales (`blime`, `calvar`) y errores tipográficos o de acentos (`sublyme grasia`, `cuan grnade`, `Juna 3 16`, `Fil 4 13`) para que siempre encuentres el recurso en segundos.
+- **Paquetes Oficiales de 5 Idiomas Adicionales (`v1.1.0`) y Ecosistema Multiplataforma:** Además de Español e Inglés integrados, en **Configuración (`⚙`) → `Idiomas oficiales descargables`** puedes instalar en 1 clic (o importar offline `.worsyra-lang.json`) los paquetes oficiales de **Portugués (`pt`)**, **Francés (`fr`)**, **Alemán (`de`)**, **Italiano (`it`)** y **Coreano (`ko`)**. WORSYRA Studio incluye además soporte **Web PWA instalable** (`appworsyra.dkript.com`) y diseño responsivo con áreas seguras táctiles para **iOS / Android (Capacitor 9)**.
+- **Actualizaciones integradas (v1.0.1+) e Instalador FFmpeg en 1 clic:** En **Configuración (`⚙`) → `Actualizaciones y Motor FFmpeg`** puedes comprobar nuevas versiones oficiales en GitHub Releases con verificación criptográfica **SHA-512** (también aparece un indicador discreto en la barra superior cuando hay una actualización lista; 100% silencioso sin internet). Si tu equipo aún no tiene **FFmpeg** para transmitir por RTMP, pulsa **`Instalar FFmpeg (1 clic)`** (en *Configuración* o directamente en la pestaña *Transmisión*) para instalarlo automáticamente en tu carpeta de usuario **sin permisos de administrador ni reiniciar la aplicación**.
 - **¿Qué pasa si se cierra el programa o se va la luz?**  
   Cada cambio se guarda automáticamente en la base local SQLite. Al volver a abrir WORSYRA Studio recuperas tu servicio, pantallas, bloqueos y posición exacta al instante.
 
@@ -356,6 +358,6 @@ Desde la pestaña **`Salidas`** supervisas todas tus pantallas en un solo lugar:
 
 <p align="center">
   <img src="../assets/branding/dkript/logo-dkript.png" alt="Dkript Inc." width="150" /><br />
-  <strong>WORSYRA Studio v1.0.0</strong> · Sitio Oficial (próximamente): <code>worsyra.dkript.com</code> · Web App (próximamente): <code>appworsyra.dkript.com</code><br />
+  <strong>WORSYRA Studio v1.1.0</strong> · Sitio Oficial (próximamente): <code>worsyra.dkript.com</code> · Web App (próximamente): <code>appworsyra.dkript.com</code><br />
   Desarrollado por <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) · <a href="https://dkript.com">dkript.com</a> · © 2026 Todos los derechos reservados.
 </p>

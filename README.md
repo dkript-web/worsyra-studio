@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>Plataforma profesional de presentación y producción audiovisual en vivo, ultra-ligera y 100% offline-first.</strong><br />
-  <sub>Desarrollada por <strong>Dkript Inc.</strong> · Primera versión pública oficial <strong>v1.0.0</strong></sub>
+  <sub>Desarrollada por <strong>Dkript Inc.</strong> · Versión pública oficial <strong>v1.1.0</strong></sub>
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="#-descargas-oficiales-v100">Descargas</a> ·
-  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><strong>📄 Guía de Uso (PDF)</strong></a> ·
+  <a href="#-descargas-oficiales-v110">Descargas</a> ·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Guia-de-Usuario-v1.1.0.pdf"><strong>📄 Guía de Uso (PDF)</strong></a> ·
   <a href="./docs/USER_GUIDE.md">Guía Web</a> ·
   <a href="#-requisitos-del-sistema-mínimos-y-recomendados">Requisitos</a> ·
   <a href="#-capturas-de-la-plataforma">Capturas</a> ·
@@ -32,23 +32,24 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v1.0.0-0284c7.svg" alt="Release v1.0.0" />
+  <img src="https://img.shields.io/badge/release-v1.1.0-0284c7.svg" alt="Release v1.1.0" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078d4.svg" alt="Windows 10/11" />
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-111827.svg" alt="macOS" />
-  <img src="https://img.shields.io/badge/Web%20%7C%20iOS%20%7C%20Android-Pr%C3%B3ximamente-64748b.svg" alt="Web, iOS & Android Coming Soon" />
+  <img src="https://img.shields.io/badge/Idiomas-ES%20%7C%20EN%20%2B%205%20Packs-0284c7.svg" alt="7 Languages" />
+  <img src="https://img.shields.io/badge/Web%20PWA%20%7C%20iOS%20%7C%20Android-Base%20Lista-0ea5e9.svg" alt="Web PWA, iOS & Android Ready" />
   <img src="https://img.shields.io/badge/electron-35.x-47848f.svg" alt="Electron 35" />
   <img src="https://img.shields.io/badge/sqlite-FTS5%20%7C%20v16-003b57.svg" alt="SQLite FTS5" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Proprietary%20EULA%20%7C%20Dkript%20Inc.-b91c1c.svg" alt="Proprietary EULA" /></a>
-  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><img src="https://img.shields.io/badge/Gu%C3%ADa%20de%20Usuario-Descargar%20PDF-047857.svg" alt="Descargar Guía de Usuario PDF" /></a>
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Guia-de-Usuario-v1.1.0.pdf"><img src="https://img.shields.io/badge/Gu%C3%ADa%20de%20Usuario-Descargar%20PDF-047857.svg" alt="Descargar Guía de Usuario PDF" /></a>
 </p>
 
 ---
 
-## ⬇️ Descargas Oficiales (`v1.0.0`)
+## ⬇️ Descargas Oficiales (`v1.1.0`)
 
 > [!IMPORTANT]
-> **Acceso Completo Gratuito por Tiempo Limitado de Lanzamiento (`v1.0.0`):**  
-> Durante el lanzamiento oficial **`v1.0.0`**, **todas las funciones completas** de WORSYRA Studio están habilitadas gratuitamente por tiempo limitado. En futuras versiones se activarán planes diferenciados (**Gratuito** y **Pro / Institucional**) bajo licencia emitida por **Dkript Inc.**  
+> **Acceso Completo Gratuito por Tiempo Limitado de Lanzamiento (`v1.1.0`):**  
+> Durante el periodo promocional de lanzamiento (**`v1.1.0`**), **todas las funciones completas** de WORSYRA Studio están habilitadas gratuitamente. En futuras versiones se activarán planes diferenciados (**Gratuito** y **Pro / Institucional**) bajo licencia emitida por **Dkript Inc.**  
 > Al iniciar la aplicación por primera vez deberás revisar y aceptar el **[Acuerdo de Licencia (EULA), Términos de Uso y Privacidad Local](./TERMS_AND_PRIVACY.md)**.
 
 <table>
@@ -77,21 +78,21 @@
   <tr>
     <td align="center" valign="top">
       <strong>Windows 10 / 11 (64-bit)</strong><br /><br />
-      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Web-Setup-1.0.0.exe">
+      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Web-Setup-1.1.0.exe">
         <img src="https://img.shields.io/badge/Instalador%20Web-0.81%20MB-0284c7?style=for-the-badge" alt="Descargar Windows Web Setup" />
       </a><br /><br />
-      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Setup-Offline-1.0.0.exe">
+      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Setup-Offline-1.1.0.exe">
         <img src="https://img.shields.io/badge/Offline-83.5%20MB-1e293b?style=flat-square" alt="Descargar Windows Offline Setup" />
       </a><br /><br />
-      <sub>Instalador Web (<code>0.81 MB</code>) descarga el paquete LZMA (<code>82.9 MB</code>) desde GitHub Releases con actualizaciones diferenciales.</sub>
+      <sub>Instalador Web (<code>~0.8 MB</code>) descarga el paquete LZMA (<code>~83 MB</code>) desde GitHub Releases con actualizaciones automáticas SHA-512.</sub>
     </td>
     <td align="center" valign="top">
       <strong>macOS 12+</strong><br /><br />
-      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-1.0.0-arm64.dmg">
-        <img src="https://img.shields.io/badge/Apple%20Silicon%20(M1--M4)-103.9%20MB-111827?style=for-the-badge" alt="Descargar macOS Apple Silicon DMG" />
+      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-1.1.0-arm64.dmg">
+        <img src="https://img.shields.io/badge/Apple%20Silicon%20(M1--M4)-DMG-111827?style=for-the-badge" alt="Descargar macOS Apple Silicon DMG" />
       </a><br /><br />
-      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-1.0.0-x64.dmg">
-        <img src="https://img.shields.io/badge/Intel%20x64-106.9%20MB-1e293b?style=flat-square" alt="Descargar macOS Intel DMG" />
+      <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-1.1.0-x64.dmg">
+        <img src="https://img.shields.io/badge/Intel%20x64-DMG-1e293b?style=flat-square" alt="Descargar macOS Intel DMG" />
       </a><br /><br />
       <sub>Paquetes nativos <code>.dmg</code> para Macs Apple Silicon (<code>arm64</code>) e Intel (<code>x64</code>).</sub>
     </td>
@@ -122,8 +123,17 @@
   🚀 <strong>Web App (próximamente):</strong> <code>appworsyra.dkript.com</code><br />
   📥 <a href="./docs/downloads/index.html"><strong>Portal de Descargas (HTML)</strong></a> ·
   📦 <a href="https://github.com/dkript-web/worsyra-studio/releases"><strong>GitHub Releases</strong></a> ·
-  📄 <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf"><strong>Descargar Guía de Uso (PDF · Gratis vs. Pro)</strong></a> ·
+  📄 <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Guia-de-Usuario-v1.1.0.pdf"><strong>Descargar Guía de Uso (PDF · Gratis vs. Pro)</strong></a> ·
   📖 <a href="./docs/USER_GUIDE.md"><strong>Leer Guía en GitHub</strong></a>
+</p>
+
+<p align="center">
+  <strong>🌐 Paquetes Oficiales de Idioma (instalables en 1 clic desde Configuración o descarga directa):</strong><br />
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/pt.worsyra-lang.json"><code>Português (pt)</code></a> ·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/fr.worsyra-lang.json"><code>Français (fr)</code></a> ·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/de.worsyra-lang.json"><code>Deutsch (de)</code></a> ·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/it.worsyra-lang.json"><code>Italiano (it)</code></a> ·
+  <a href="https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/ko.worsyra-lang.json"><code>한국어 (ko)</code></a>
 </p>
 
 > [!NOTE]
@@ -197,7 +207,7 @@ WORSYRA Studio está diseñado desde cero para correr fluido en computadoras mod
    - **Filtros Nativos de Micrófono:** Eliminación de Ruido + High-Pass, Noise Gate, Compresor de Voz, EQ 3 Bandas con presets, Limitador y Ganancia Extra.
    - **Recorte de Fondo de Cámara (Solo Persona):** 3 motores (**IA Local 100% offline**, **Chroma Key**, **Fondo Estático Ultra-Ligero**) + 5 fondos virtuales (Video animado, Foto, Desenfoque, Color/Verde Chroma y Transparente).
 7. **Salidas Independientes + Control Remoto Colaborativo LAN:** Templo limpio, Stage Display (acordes, siguiente diapositiva, reloj y temporizador), Broadcast Overlay, Audio Auxiliar de cabina y Control Remoto web en red local protegido por PIN de 6 dígitos y 3 roles.
-8. **Blindaje de Instalación Limpia y Seguridad:** Acuerdo Legal Clickwrap obligatorio al primer inicio, Asistente opcional de Biblias/Cantos (`Continuar sin archivos` con 0 errores), validación previa de archivos antes de copiarlos, `AppErrorBoundary` recuperable, Tema Oscuro/Claro e idioma `ES ↔ EN` al 100%.
+8. **Blindaje de Instalación Limpia, Auto-Actualizador y FFmpeg en 1 Clic (`v1.1.0`):** Acuerdo Legal Clickwrap obligatorio al primer inicio, Asistente opcional (`Continuar sin archivos` con 0 errores), **Auto-Actualizador integrado con verificación SHA-512** (100% silencioso sin internet), **Instalador guiado de FFmpeg en 1 clic** sin permisos de administrador ni reinicio, **5 paquetes oficiales de idioma instalables** (`pt`, `fr`, `de`, `it`, `ko`) más Español/Inglés integrados, y base **Web PWA / Capacitor 9** para iOS y Android.
 
 ---
 
@@ -206,10 +216,10 @@ WORSYRA Studio está diseñado desde cero para correr fluido en computadoras mod
 - **Licencia Maestra Propietaria (EULA):** [`LICENSE`](./LICENSE)
 - **Términos de Uso, Privacidad 100% Local y Descargo Legal (ES / EN):** [`TERMS_AND_PRIVACY.md`](./TERMS_AND_PRIVACY.md)
 
-| Aspecto | Condición Oficial (`v1.0.0`) |
+| Aspecto | Condición Oficial (`v1.1.0`) |
 | :--- | :--- |
 | **Propiedad Intelectual** | Software propietario de **Dkript Inc.** (`© 2026 Joel Jonathan Perez Delgado`). Prohibida su comercialización, reventa o redistribución sin autorización escrita. |
-| **Acceso Promocional `v1.0.0`** | **Modo Completo habilitado gratis únicamente por tiempo limitado de lanzamiento.** Futuras versiones introducirán planes **Gratuito** y **Pro / Institucional** con validación de licencia. |
+| **Acceso Promocional `v1.1.0`** | **Modo Completo habilitado gratis únicamente por tiempo limitado de lanzamiento.** Futuras versiones introducirán planes **Gratuito** y **Pro / Institucional** con validación de licencia. |
 | **Contenidos de Terceros (CCLI / Biblias)** | WORSYRA Studio es una herramienta técnica neutral offline. Cada usuario es **exclusivamente responsable** por las licencias de derechos de autor de Biblias, letras, música, videos y transmisiones que opere. |
 | **Privacidad y Cero Telemetría** | **100% local:** Dkript Inc. no recopila ni transmite tus archivos, letras, audio, video ni claves RTMP. El usuario es responsable del consentimiento de imagen/voz de personas grabadas. |
 | **Aceptación Obligatoria (Clickwrap)** | Al iniciar la app por primera vez, el operador debe aceptar expresamente las 3 casillas del Acuerdo Legal (registrado localmente con fecha y versión). |
@@ -220,14 +230,14 @@ WORSYRA Studio está diseñado desde cero para correr fluido en computadoras mod
 
 - **¿Encontraste un problema o tienes una sugerencia?** Abre un ticket en la pestaña **[Issues](https://github.com/dkript-web/worsyra-studio/issues)** indicando tu sistema operativo (Windows / macOS) y los pasos para reproducirlo.
 - **¿Cómo empiezo sin Biblias ni cantos?** Al iniciar WORSYRA Studio por primera vez, el Asistente te permite importar tus propios archivos (`.xml`, `.xmm`, `.sqlite`, `.cho`, `.json`, `.txt`, `.csv`) o pulsar **«Continuar sin archivos»** para operar al instante sin errores.
-- **¿Necesitas otro idioma en la interfaz?** WORSYRA Studio detecta automáticamente **Español** o **English** (y usa **Inglés** por defecto en otros idiomas). En futuras actualizaciones se podrán instalar paquetes adicionales `.worsyra-lang.json` desde **Configuración (`⚙`)**.
+- **¿Necesitas otro idioma en la interfaz?** WORSYRA Studio detecta automáticamente **Español** o **English** (y usa **Inglés** por defecto en otros idiomas). Desde **Configuración (`⚙`) → Idiomas oficiales descargables** puedes instalar en 1 clic **Português**, **Français**, **Deutsch**, **Italiano** o **한국어** (o importar cualquier archivo `.worsyra-lang.json` offline).
 
 ---
 
 ## 📚 Documentación Oficial
 
-- [**📄 Descargar Guía de Usuario Oficial en PDF (Español · Gratis vs. Pro · 5.6 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-Guia-de-Usuario-v1.0.0.pdf)
-- [**📄 Download Official User Guide PDF (English · Free vs. Pro · 5.0 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.0.0/WORSYRA-Studio-User-Guide-v1.0.0-EN.pdf)
+- [**📄 Descargar Guía de Usuario Oficial en PDF (Español · Gratis vs. Pro · 5.67 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-Guia-de-Usuario-v1.1.0.pdf)
+- [**📄 Download Official User Guide PDF (English · Free vs. Pro · 5.04 MB)**](https://github.com/dkript-web/worsyra-studio/releases/download/v1.1.0/WORSYRA-Studio-User-Guide-v1.1.0-EN.pdf)
 - [**📖 Leer Guía en GitHub (Español)**](./docs/USER_GUIDE.md) · [**📖 Read Guide on GitHub (English)**](./docs/USER_GUIDE.en.md)
 - [**📥 Portal Web de Descargas (`docs/downloads/index.html`)**](./docs/downloads/index.html)
 - [**⚖️ Licencia Propietaria (EULA)**](./LICENSE) · [**🔒 Términos de Uso y Privacidad Local**](./TERMS_AND_PRIVACY.md)

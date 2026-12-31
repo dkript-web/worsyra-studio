@@ -202,6 +202,8 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
   No. Physical service screens are strictly isolated and only display clean worship/scripture/presentation content.
 - **Does the live stream stop if I switch to Media to search a song?**  
   No. Cameras, microphones, recording, and RTMP streaming run persistently in the background across all tabs.
+- **5 Official Add-On Language Packs (`v1.1.0`) & Multiplatform Ecosystem:** Alongside built-in Spanish and English, open **Settings (`⚙`) → `Official downloadable languages`** to install **Portuguese (`pt`)**, **French (`fr`)**, **German (`de`)**, **Italian (`it`)**, or **Korean (`ko`)** in 1 click (or import `.worsyra-lang.json` offline). WORSYRA Studio also ships with installable **Web PWA** support (`appworsyra.dkript.com`) and touch/safe-area responsive styling for **iOS / Android (Capacitor 9)**.
+- **Built-in Updates (v1.0.1+) & 1-Click FFmpeg Installer:** In **Settings (`⚙`) → `Updates & FFmpeg Engine`**, check for official GitHub Releases updates with cryptographic **SHA-512** verification (a discreet badge also appears in the Top Bar when an update is ready; 100% silent while offline). If your computer doesn't have **FFmpeg** for RTMP streaming yet, click **`Install FFmpeg (1 click)`** (in *Settings* or right inside the *Broadcast* tab) to install it automatically into your user folder **with no admin rights and no restart required**.
 - **What happens if power goes out or the app closes unexpectedly?**  
   Every change is automatically saved to local SQLite so you recover your service, displays, and exact state immediately on restart.
 
@@ -236,6 +238,6 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
 
 <p align="center">
   <img src="../assets/branding/dkript/logo-dkript.png" alt="Dkript Inc." width="150" /><br />
-  <strong>WORSYRA Studio v1.0.0</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
+  <strong>WORSYRA Studio v1.1.0</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
   Developed by <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) · <a href="https://dkript.com">dkript.com</a> · © 2026 All rights reserved.
 </p>
