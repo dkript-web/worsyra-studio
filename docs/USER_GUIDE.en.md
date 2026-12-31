@@ -202,8 +202,13 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
   No. Physical service screens are strictly isolated and only display clean worship/scripture/presentation content.
 - **Does the live stream stop if I switch to Media to search a song?**  
   No. Cameras, microphones, recording, and RTMP streaming run persistently in the background across all tabs.
-- **5 Official Add-On Language Packs (`v1.1.0`) & Multiplatform Ecosystem:** Alongside built-in Spanish and English, open **Settings (`⚙`) → `Official downloadable languages`** to install **Portuguese (`pt`)**, **French (`fr`)**, **German (`de`)**, **Italian (`it`)**, or **Korean (`ko`)** in 1 click (or import `.worsyra-lang.json` offline). WORSYRA Studio also ships with installable **Web PWA** support (`appworsyra.dkript.com`) and touch/safe-area responsive styling for **iOS / Android (Capacitor 9)**.
-- **Built-in Updates (v1.0.1+) & 1-Click FFmpeg Installer:** In **Settings (`⚙`) → `Updates & FFmpeg Engine`**, check for official GitHub Releases updates with cryptographic **SHA-512** verification (a discreet badge also appears in the Top Bar when an update is ready; 100% silent while offline). If your computer doesn't have **FFmpeg** for RTMP streaming yet, click **`Install FFmpeg (1 click)`** (in *Settings* or right inside the *Broadcast* tab) to install it automatically into your user folder **with no admin rights and no restart required**.
+- **How to Add Another Interface Language (Step by Step):**  
+  WORSYRA Studio includes **English** and **Spanish** out of the box (automatically matched to your OS language, defaulting to English for others). To add **Portuguese (`pt`)**, **French (`fr`)**, **German (`de`)**, **Italian (`it`)**, or **Korean (`ko`)** without bloating the base installer:
+  1. **1-Click Online Install:** Open **Settings (`⚙`) → `Interface Language` → `Official downloadable languages`** and click **`Install`** next to the language you want. The app downloads the lightweight `.worsyra-lang.json` file (~5 KB) from GitHub Releases, saves it locally, and switches immediately. Afterward it works **100% offline**.
+  2. **100% Offline USB Install (air-gapped booth PCs):** Download the `.worsyra-lang.json` file (e.g., `pt.worsyra-lang.json`) from the [official GitHub Release](https://github.com/dkript-web/worsyra-studio/releases/latest) on any internet-connected device, copy it via USB, open **Settings (`⚙`) → `Interface Language`**, click **`+ Import file`**, and select it.
+  3. **Uninstall an extra language:** Click the trash icon next to any installed language pack in Settings.
+- **External Projection Text Size (`70%` – `150%`):** In **Settings (`⚙`) → `Workspace & Performance` → `External projection text size`**, pick a preset (`85%`, `100%`, `120%`, `140%`) or drag the slider to adapt global lyric/scripture sizing to your church's projector or LED screen size without editing songs individually.
+- **Built-in Updates (`v1.1.1+`) & 1-Click FFmpeg Installer:** At the top of **Settings (`⚙`)**, click **`Check for updates`** / **`Update now`** (cryptographically verified via **SHA-512**, 100% silent while offline). Running the Windows installer over an earlier `v1.0.0` install automatically updates in place **without manual uninstall, without duplicate apps, and preserving all Bibles, Songs, and Services**. For RTMP streaming without FFmpeg, click **`Install FFmpeg (1 click)`** in *Broadcast* or *Settings* (no admin rights or restart needed).
 - **What happens if power goes out or the app closes unexpectedly?**  
   Every change is automatically saved to local SQLite so you recover your service, displays, and exact state immediately on restart.
 
@@ -238,6 +243,6 @@ In **Outputs & Active Cameras** you see live thumbnails of every active camera a
 
 <p align="center">
   <img src="../assets/branding/dkript/logo-dkript.png" alt="Dkript Inc." width="150" /><br />
-  <strong>WORSYRA Studio v1.1.0</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
+  <strong>WORSYRA Studio v1.1.1</strong> · Official Site (coming soon): <code>worsyra.dkript.com</code> · Web App (coming soon): <code>appworsyra.dkript.com</code><br />
   Developed by <strong>Dkript Inc.</strong> (Joel Jonathan Perez Delgado) · <a href="https://dkript.com">dkript.com</a> · © 2026 All rights reserved.
 </p>
